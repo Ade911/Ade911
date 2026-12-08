@@ -3,7 +3,7 @@
 ### Security Operations Centre Analyst
 **SIEM | Threat Detection | Incident Investigation and Response**
 
-[LinkedIn](https://www.linkedin.com/in/sunday-adewumi-87a30a25b) · [Email](mailto:sundayadewumi101@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/sunday-adewumi-87a30a25b) · [Email](mailto:adesun027@gmail.com)
 
 
 ## Professional Summary
@@ -83,7 +83,7 @@ April, 2022
 ## Connect With Me
 
 - [LinkedIn](https://www.linkedin.com/in/sunday-adewumi-87a30a25b)
-- [Email](mailto:sundayadewumi101@gmail.com)
+- [Email](mailto:adesun027@gmail.com)
 
 ---
 
