@@ -8,7 +8,7 @@
 
 ## Professional Summary
 
-I am a Security Operations Centre Analyst with four years of practical experience in cybersecurity operations. I specialize in security monitoring, alert investigation and incident response. My work focuses on analyzing security telemetry, identifying suspicious activity, validating threats and supporting timely incident containment and resolution.
+I am a Security Operations Centre Analyst with years of practical experience in cybersecurity operations. I specialize in security monitoring, alert investigation and incident response. My work focuses on analyzing security telemetry, identifying suspicious activity, validating threats and supporting timely incident containment and resolution.
 
 
 ## Core Competencies
