@@ -47,7 +47,7 @@ I am a Security Operations Centre Analyst with four years of practical experienc
 ## Professional Experience
 
 **SOC Analyst — Halisans Technologies, Qatar**  
-April, 2022
+Deceember, 2024
 
 - Monitored security alerts across endpoint, network, and cloud environments, investigated suspicious activities, and escalated potential security incidents for further analysis and resolution.
 - Analysed security logs using SIEM tools to identify unusual login attempts, suspicious IP addresses, potential malware activity, and indicators of compromise.
