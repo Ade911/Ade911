@@ -23,6 +23,7 @@ I am a Security Operations Centre Analyst with years of practical experience in 
 
 | Project | Key deliverables | Repository |
 |---|---|---|
+| Cybersecurity Control Mapping Framework | NISFT CSF, NIST 800-53, ISO27001, CIS CONTTROL | [View Repository](https://github.com/Ade911/Cybersecurity-Control-Mapping-Framework) |
 | SIEM Operations and Log Analysis | KQL queries and log analysis reports | [View project](https://github.com/Ade911/siem) |
 | Security Monitoring and Threat Detection | Detection use cases and monitoring evidence | [View project](https://github.com/Ade911/monitoring) |
 | Alert Investigation and Triage | Alert triage reports and investigation timelines | [View project](https://github.com/Ade911/triage) |
